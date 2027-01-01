@@ -1,34 +1,47 @@
-# Cadence — Architectural Acoustic Panels & Listening Rooms
+﻿# Cadence — Architectural Acoustic Panels & Listening Rooms
 
-A serene ultramarine-and-parchment editorial showcase for **Cadence**, a fictional Copenhagen studio crafting acoustic oak timber panels and concert-grade listening spaces.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-111111?style=for-the-badge)](https://monsterflick.github.io/cadence-acoustics/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge)](https://gsap.com)
 
-## Preview
+Serene ultramarine-and-parchment showcase featuring a stippled concentric sound-ripple horizon, radial spec node map, and smooth scroll animations.
+
+> Crafted with care by **[SoWeBuild](https://sowebuild.in)** (sowebuild.in).
+
+## Live Preview
+**[Open Live Site →](https://monsterflick.github.io/cadence-acoustics/)**
+
+## Screenshots
 
 ### Desktop Hero
-![Cadence Desktop Hero](./docs/desktop-hero.png)
+![Desktop Hero](./docs/desktop-hero.png)
 
 ### Full Page Scroll
-![Cadence Full Page](./docs/desktop-full.png)
+![Full Page](./docs/desktop-full.png)
 
-### Mobile View
-![Cadence Mobile Preview](./docs/mobile-preview.png)
-
-## Features
-- **Stippled Ripple Horizon Hero:** Pointillist ultramarine-on-sand acoustic rings with scroll parallax and masked `Instrument Serif` headline reveal.
-- **Radial Spec Node Map:** Floating pill callouts framing the central `Cadence S-04` absorption specification card.
-- **Lenis + GSAP ScrollTrigger:** Smooth inertia scrolling respecting `prefers-reduced-motion`.
-- **GitHub Pages Ready:** Includes `.github/workflows/deploy.yml`.
+### Mobile Preview
+![Mobile Preview](./docs/mobile-preview.png)
 
 ## Local Development
 
-```bash
+`ash
 npm install
 npm run dev
-```
+`
 
 ## Production Build
 
-```bash
+`ash
 npm run build
 npm run preview
-```
+`
+
+---
+
+<p align="center">
+  <img src="./public/brand/sowebuild-symbol.svg" alt="SoWeBuild" width="22" height="22" />
+  <br />
+  <strong>Crafted by <a href="https://sowebuild.in">sowebuild.in</a></strong>
+</p>

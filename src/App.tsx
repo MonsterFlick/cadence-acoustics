@@ -273,9 +273,20 @@ export function App() {
           <div className="font-serif text-[clamp(3.4rem,10vw,8rem)] leading-[0.82] tracking-[-0.02em]">
             Cadence<span className="text-[#F0E4CE]/45">.</span>
           </div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#F0E4CE]/60">
-            © 2027 Cadence Acoustics Copenhagen
-          </p>
+          <div className="flex flex-col sm:items-end gap-2">
+            <a
+              href="https://sowebuild.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-[#F0E4CE]/85 hover:text-white transition-colors"
+            >
+              <img src="./brand/sowebuild-symbol.svg" alt="SoWeBuild" className="h-3.5 w-3.5" />
+              <span>Crafted by sowebuild.in</span>
+            </a>
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#F0E4CE]/60">
+              © 2027 Cadence Acoustics Copenhagen
+            </p>
+          </div>
         </div>
       </footer>
     </div>
