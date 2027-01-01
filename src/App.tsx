@@ -16,7 +16,7 @@ const LEFT_NODES = [
 const RIGHT_NODES = [
   'NRC 0.92 absorption rating',
   'Custom hall reverberation tuning',
-  '240Hz â€“ 4kHz mid-range clarity',
+  '240Hz – 4kHz mid-range clarity',
   '40+ listening rooms built',
 ];
 
