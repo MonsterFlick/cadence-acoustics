@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+﻿import { useEffect, useRef } from 'react';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -16,7 +16,7 @@ const LEFT_NODES = [
 const RIGHT_NODES = [
   'NRC 0.92 absorption rating',
   'Custom hall reverberation tuning',
-  '240Hz – 4kHz mid-range clarity',
+  '240Hz â€“ 4kHz mid-range clarity',
   '40+ listening rooms built',
 ];
 
@@ -28,6 +28,7 @@ export function App() {
     if (prefersReduced) return;
 
     const lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    (window as unknown as { __LENIS__?: typeof lenis }).__LENIS__ = lenis;
     lenis.on('scroll', ScrollTrigger.update);
     const tick = (time: number) => lenis.raf(time * 1000);
     gsap.ticker.add(tick);
@@ -226,13 +227,13 @@ export function App() {
               <div className="mt-5 space-y-3 text-xs">
                 <div className="rounded bg-[#F0E4CE]/12 px-3.5 py-2.5">
                   <span className="font-mono text-[10px] uppercase text-[#F0E4CE]/65">Decay Target</span>
-                  <p className="font-semibold mt-0.5">0.42s RT60 in 60m² listening room</p>
+                  <p className="font-semibold mt-0.5">0.42s RT60 in 60mÂ² listening room</p>
                 </div>
                 <div className="rounded bg-[#F0E4CE] text-[#083EA8] px-3.5 py-3 space-y-1">
                   <p className="font-mono text-[10px] uppercase font-semibold">Absorption Profile</p>
-                  <p>250 Hz · 0.68 NRC</p>
-                  <p>1,000 Hz · 0.94 NRC</p>
-                  <p>4,000 Hz · 0.89 NRC</p>
+                  <p>250 Hz Â· 0.68 NRC</p>
+                  <p>1,000 Hz Â· 0.94 NRC</p>
+                  <p>4,000 Hz Â· 0.89 NRC</p>
                 </div>
               </div>
             </div>
@@ -284,7 +285,7 @@ export function App() {
               <span>Crafted by sowebuild.in</span>
             </a>
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#F0E4CE]/60">
-              © 2027 Cadence Acoustics Copenhagen
+              Â© 2027 Cadence Acoustics Copenhagen
             </p>
           </div>
         </div>
